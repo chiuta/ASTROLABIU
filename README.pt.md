@@ -20,11 +20,16 @@ Esqueleto inicial (pré-alfa): o workspace compila e os testes passam no CI. Cad
 
 Nada disto está ainda implementado: cada ponto é uma tarefa aberta em `docs/issues/`.
 
+## Circunstâncias locais do eclipse (2027-08-02)
+
+`astrolabiu eclipse LAT LON [ALTURA_M]` mostra os contactos, a magnitude e a obscuração do eclipse total de 2 de agosto de 2027 para qualquer local; `cargo run -p astrolabiu-cli --example next_eclipse -- LAT LON` responde a «o próximo eclipse a partir de onde estás». Os contactos são comparados com os valores NASA/GSFC do eclipse máximo, uma tabela pública de cidades e um cálculo independente com JPL DE421; vê `docs/API.md` para a API, as convenções e os limites.
+
 ## Compilar e testar
 
 ```bash
 cargo test --workspace
 cargo run -p astrolabiu-cli -- jd 2027 8 2.5
+cargo run -p astrolabiu-cli -- eclipse 25.6872 32.6396
 ```
 
 ## Contribuir

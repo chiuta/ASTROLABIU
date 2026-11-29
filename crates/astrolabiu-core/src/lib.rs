@@ -1,6 +1,28 @@
+#![warn(missing_docs)]
 //! ASTROLABIU core: sky-event primitives.
 //!
+//! * Calendar and Julian Day conversions (this module).
+//! * [`eclipse`]: solar-eclipse local circumstances from Besselian elements, with the elements of
+//!   the total eclipse of 2027-08-02 ([`eclipse::ECLIPSE_2027_08_02`]).
+//!
+//! # Example: when is the 2027 eclipse seen from Luxor?
+//!
+//! ```
+//! use astrolabiu_core::eclipse::{
+//!     ECLIPSE_2027_08_02, DELTA_T_2027_08_02, Kind, Observer, format_jd, local_circumstances,
+//! };
+//!
+//! let luxor = Observer::new(25.6872, 32.6396, 0.0);
+//! let l = local_circumstances(&ECLIPSE_2027_08_02, &luxor, DELTA_T_2027_08_02).unwrap();
+//! assert_eq!(l.kind, Kind::Total);
+//! // Maximum about 10:05 UT, totality close to 6 min 20 s.
+//! assert!(format_jd(l.maximum).starts_with("2027-08-02 10:05"));
+//! assert!((l.central_duration_s.unwrap() - 380.0).abs() < 3.0);
+//! ```
+//!
 //! Basis (public textbook mathematics): J. Meeus, *Astronomical Algorithms*, 2nd ed., chapter 7.
+
+pub mod eclipse;
 
 /// Julian Day of the epoch J2000.0 (2000-01-01 12:00 TT).
 pub const J2000: f64 = 2_451_545.0;

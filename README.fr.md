@@ -20,11 +20,16 @@ Squelette précoce (pré-alpha) : le workspace compile et les tests passent en C
 
 Rien de tout cela n’est encore implémenté : chaque point est une tâche ouverte dans `docs/issues/`.
 
+## Circonstances locales de l'éclipse (2027-08-02)
+
+`astrolabiu eclipse LAT LON [HAUTEUR_M]` affiche les contacts, la magnitude et l'obscuration de l'éclipse totale du 2 août 2027 pour n'importe quel lieu ; `cargo run -p astrolabiu-cli --example next_eclipse -- LAT LON` répond à « la prochaine éclipse depuis chez vous ». Les contacts sont comparés aux valeurs NASA/GSFC de l'éclipse maximale, à un tableau public de villes et à un calcul indépendant à partir de JPL DE421 ; voir `docs/API.md` pour l'API, les conventions et les limites.
+
 ## Compiler et tester
 
 ```bash
 cargo test --workspace
 cargo run -p astrolabiu-cli -- jd 2027 8 2.5
+cargo run -p astrolabiu-cli -- eclipse 25.6872 32.6396
 ```
 
 ## Contribuer

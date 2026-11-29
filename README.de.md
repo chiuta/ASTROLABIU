@@ -20,11 +20,16 @@ Frühes Grundgerüst (Pre-Alpha): Das Workspace baut, und die Tests laufen in de
 
 Nichts davon ist bisher umgesetzt: Jeder Punkt ist eine offene Aufgabe in `docs/issues/`.
 
+## Lokale Umstände der Finsternis (2027-08-02)
+
+`astrolabiu eclipse LAT LON [HÖHE_M]` gibt Kontakte, Größe und Bedeckung der totalen Sonnenfinsternis vom 2. August 2027 für jeden Ort aus; `cargo run -p astrolabiu-cli --example next_eclipse -- LAT LON` beantwortet „die nächste Finsternis an Ihrem Ort“. Die Kontakte werden mit den NASA/GSFC-Werten der größten Finsternis, einer öffentlichen Städtetabelle und einer unabhängigen Rechnung mit JPL DE421 verglichen; siehe `docs/API.md` für API, Konventionen und Grenzen.
+
 ## Bauen und testen
 
 ```bash
 cargo test --workspace
 cargo run -p astrolabiu-cli -- jd 2027 8 2.5
+cargo run -p astrolabiu-cli -- eclipse 25.6872 32.6396
 ```
 
 ## Mitmachen

@@ -20,11 +20,16 @@ Schelet timpuriu (pre-alfa): workspace-ul se compilează, iar testele trec în C
 
 Nimic din asta nu este implementat încă: fiecare punct este o sarcină deschisă în `docs/issues/`.
 
+## Circumstanțe locale ale eclipsei (2027-08-02)
+
+`astrolabiu eclipse LAT LON [ÎNĂLȚIME_M]` afișează contactele, magnitudinea și obscurația eclipsei totale din 2 august 2027 pentru orice loc; `cargo run -p astrolabiu-cli --example next_eclipse -- LAT LON` răspunde la „următoarea eclipsă de la tine”. Contactele sunt verificate față de valorile NASA/GSFC pentru eclipsa maximă, un tabel public de orașe și un calcul independent din JPL DE421; vezi `docs/API.md` pentru API, convenții și limite.
+
 ## Compilare și testare
 
 ```bash
 cargo test --workspace
 cargo run -p astrolabiu-cli -- jd 2027 8 2.5
+cargo run -p astrolabiu-cli -- eclipse 25.6872 32.6396
 ```
 
 ## Contribuie
