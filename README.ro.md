@@ -1,4 +1,4 @@
-# ASTROLABIU — Motor pentru evenimente cerești: scări de timp, eclipse, răsărit/apus și calendare — Rust pur, MIT.
+# ASTROLABIU — Motor pentru evenimente cerești: scări de timp, eclipse, răsărit/apus și calendare — Rust pur, Apache-2.0.
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 

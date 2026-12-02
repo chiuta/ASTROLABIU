@@ -1,4 +1,4 @@
-# ASTROLABIU — Moteur d'événements célestes : échelles de temps, éclipses, lever/coucher et calendriers — Rust pur, MIT.
+# ASTROLABIU — Moteur d'événements célestes : échelles de temps, éclipses, lever/coucher et calendriers — Rust pur, Apache-2.0.
 
 [English](README.md) · [Română](README.ro.md) · **Français** · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
