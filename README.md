@@ -1,4 +1,4 @@
-# ASTROLABIU — Sky-events engine: time scales, eclipses, rise/set and calendars — pure Rust, MIT.
+# ASTROLABIU — Sky-events engine: time scales, eclipses, rise/set and calendars — pure Rust, Apache-2.0.
 
 **English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 

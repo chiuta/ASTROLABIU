@@ -1,4 +1,4 @@
-# ASTROLABIU — Himmelsereignis-Engine: Zeitskalen, Finsternisse, Auf-/Untergang und Kalender — reines Rust, MIT.
+# ASTROLABIU — Himmelsereignis-Engine: Zeitskalen, Finsternisse, Auf-/Untergang und Kalender — reines Rust, Apache-2.0.
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 

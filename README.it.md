@@ -1,4 +1,4 @@
-# ASTROLABIU — Motore di eventi celesti: scale del tempo, eclissi, sorgere/tramonto e calendari — Rust puro, MIT.
+# ASTROLABIU — Motore di eventi celesti: scale del tempo, eclissi, sorgere/tramonto e calendari — Rust puro, Apache-2.0.
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · **Italiano** · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 

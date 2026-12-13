@@ -1,4 +1,4 @@
-# ASTROLABIU — Motor de eventos celestes: escalas de tiempo, eclipses, salida/puesta y calendarios — Rust puro, MIT.
+# ASTROLABIU — Motor de eventos celestes: escalas de tiempo, eclipses, salida/puesta y calendarios — Rust puro, Apache-2.0.
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
