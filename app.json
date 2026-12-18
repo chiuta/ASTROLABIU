@@ -1,8 +1,66 @@
 {
-  "name": "astrolabiu",
+  "schema": 1,
   "slug": "astrolabiu",
+  "name": "ASTROLABIU — Sky-events engine: time scales, eclipses, rise/set and calendars — pure Rust, Apache-2.0",
   "version": "0.1.0-alpha.1",
   "updated": "2026-11-22",
-  "repository": "https://github.com/chiuta/astrolabiu",
-  "url": "https://astrolabiu.chiuta.ro/"
+  "description": "Sky-events engine: time scales, eclipses, rise/set and calendars — pure Rust, Apache-2.0",
+  "egress": [],
+  "permissions": [
+    "clipboard",
+    "localStorage"
+  ],
+  "storageKeys": [],
+  "sizeBytes": 248585,
+  "sha256": "52865b437b3ef303560b413d0703ce7c56c5c0f7403493fcabd187d67962d4a3",
+  "csp": {
+    "present": true,
+    "directives": {
+      "default-src": "'none'",
+      "script-src": "sha256×4",
+      "style-src": "sha256×2",
+      "img-src": "data:",
+      "base-uri": "'none'",
+      "form-action": "'none'",
+      "upgrade-insecure-requests": "''"
+    },
+    "scriptInline": "hash",
+    "connect": "'none'"
+  },
+  "features": {
+    "export": false,
+    "import": false,
+    "i18n": [
+      "ro",
+      "en",
+      "fr",
+      "it",
+      "es",
+      "pt",
+      "hu",
+      "de"
+    ],
+    "pwa": {
+      "manifest": false,
+      "serviceWorker": false
+    },
+    "modules": [
+      "core",
+      "store",
+      "view",
+      "a11y",
+      "share"
+    ]
+  },
+  "kit": {
+    "version": "1.8.3",
+    "modules": [
+      "core",
+      "store",
+      "view",
+      "a11y",
+      "share"
+    ]
+  },
+  "selfSerializing": false
 }
