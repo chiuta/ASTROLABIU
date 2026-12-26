@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "astrolabiu",
   "name": "ASTROLABIU — Sky-events engine: time scales, eclipses, rise/set and calendars — pure Rust, Apache-2.0",
-  "version": "0.1.0-alpha.1",
-  "updated": "2026-11-22",
+  "version": "0.1.0-alpha.2",
+  "updated": "2026-12-26",
   "description": "Sky-events engine: time scales, eclipses, rise/set and calendars — pure Rust, Apache-2.0",
   "egress": [],
   "permissions": [
@@ -12,7 +12,7 @@
   ],
   "storageKeys": [],
   "sizeBytes": 280614,
-  "sha256": "bec3773bfe904dfbdd85b6a01e4853eb3e0aba1ba1f10659b0e3b16df820f34c",
+  "sha256": "0c27c79c71aab5eaefa728978eb34cd7dc54baa166d4a5c565deba28178cd49a",
   "csp": {
     "present": true,
     "directives": {

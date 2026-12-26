@@ -3,7 +3,7 @@ resolver = "2"
 members = ["crates/astrolabiu-core", "crates/astrolabiu-cli"]
 
 [workspace.package]
-version = "0.1.0-alpha.1"
+version = "0.1.0-alpha.2"
 edition = "2024"
 rust-version = "1.88"
 license = "Apache-2.0"
@@ -11,7 +11,7 @@ authors = ["Alexio"]
 repository = "https://github.com/chiuta/ASTROLABIU"
 
 [workspace.dependencies]
-astrolabiu-core = { path = "crates/astrolabiu-core", version = "0.1.0-alpha.1" }
+astrolabiu-core = { path = "crates/astrolabiu-core", version = "0.1.0-alpha.2" }
 
 [profile.release]
 opt-level = 3
